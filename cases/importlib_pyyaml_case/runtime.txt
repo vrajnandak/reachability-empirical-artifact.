@@ -1,0 +1,9 @@
+RUNTIME_VULNERABLE_BEHAVIOR_CONFIRMED
+Starting controlled importlib + PyYAML test...
+DYNAMIC_IMPORT: yaml module loaded
+PyYAML version: 5.3.1
+
+Calling yaml.load through dynamically imported module...
+
+RUNTIME_REACHED: yaml.load
+yaml.load returned: 0

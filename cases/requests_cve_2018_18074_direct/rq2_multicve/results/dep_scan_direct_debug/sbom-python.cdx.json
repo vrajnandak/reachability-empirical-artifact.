@@ -1,0 +1,79 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:7603cb52-b7ad-4863-b30e-c6dce519e316",
+  "version": 2,
+  "metadata": {
+    "timestamp": "2026-10-04T07:26:26Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "12.8.0",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@12.8.0",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@12.8.0",
+          "publisher": "OWASP Foundation",
+          "authors": [
+            {
+              "name": "OWASP Foundation"
+            }
+          ]
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "component": {
+      "group": "",
+      "name": "cases",
+      "version": "latest",
+      "type": "application",
+      "bom-ref": "pkg:pypi/cases@latest",
+      "purl": "pkg:pypi/cases@latest"
+    },
+    "properties": []
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:pypi/cases@latest",
+      "dependsOn": []
+    }
+  ],
+  "annotations": [
+    {
+      "bom-ref": "metadata-annotations",
+      "subjects": [
+        "pkg:pypi/cases@latest"
+      ],
+      "annotator": {
+        "component": {
+          "group": "@cyclonedx",
+          "name": "cdxgen",
+          "version": "12.8.0",
+          "purl": "pkg:npm/%40cyclonedx/cdxgen@12.8.0",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cyclonedx/cdxgen@12.8.0",
+          "publisher": "OWASP Foundation",
+          "authors": [
+            {
+              "name": "OWASP Foundation"
+            }
+          ]
+        }
+      },
+      "timestamp": "2026-10-04T07:26:26Z",
+      "text": "This Software Bill-of-Materials (SBOM) document was created on Sunday, October 4, 2026 with cdxgen. The data was captured during the build lifecycle phase. The document describes an application named 'cases'. BOM file is empty without components."
+    }
+  ]
+}

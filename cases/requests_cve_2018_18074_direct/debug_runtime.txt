@@ -1,0 +1,20 @@
+/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/.venv/lib/python3.10/site-packages/urllib3/connectionpool.py:852: InsecureRequestWarning: Unverified HTTPS request is being made. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#ssl-warnings
+  warnings.warn((
+
+=== SESSION.SEND ===
+URL: https://127.0.0.1:18443/start
+Authorization: Bearer RQ2_TEST_SECRET_2018
+
+=== rebuild_auth ===
+from: https://127.0.0.1:18443/start
+to  : http://127.0.0.1:18081/final
+Authorization BEFORE: Bearer RQ2_TEST_SECRET_2018
+Authorization AFTER : Bearer RQ2_TEST_SECRET_2018
+
+=== SESSION.SEND ===
+URL: http://127.0.0.1:18081/final
+Authorization: Bearer RQ2_TEST_SECRET_2018
+
+=== FINAL RESPONSE ===
+status: 200
+url: http://127.0.0.1:18081/final

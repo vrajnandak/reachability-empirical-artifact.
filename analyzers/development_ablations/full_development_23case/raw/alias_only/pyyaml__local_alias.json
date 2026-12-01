@@ -1,0 +1,61 @@
+{
+  "decision": {
+    "verdict": "WARN",
+    "reason": "2 reachable finding(s) below block threshold"
+  },
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 1,
+    "informational": 0
+  },
+  "findings": [
+    {
+      "osv_id": "GHSA-8q59-q68h-6hv4",
+      "cve_ids": [
+        "CVE-2020-14343"
+      ],
+      "package": "pyyaml",
+      "installed_version": "5.3.1",
+      "cvss": 9.8,
+      "epss": 0.05984,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "yaml.load",
+      "path": [
+        "app.<module>",
+        "ext:yaml.load"
+      ],
+      "score": 31.2,
+      "severity": "medium",
+      "fixed_versions": [
+        "5.4"
+      ],
+      "remediation": "upgrade pyyaml to >= 5.4"
+    },
+    {
+      "osv_id": "PYSEC-2021-142",
+      "cve_ids": [
+        "CVE-2020-14343"
+      ],
+      "package": "pyyaml",
+      "installed_version": "5.3.1",
+      "cvss": null,
+      "epss": 0.05984,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "yaml.load",
+      "path": [
+        "app.<module>",
+        "ext:yaml.load"
+      ],
+      "score": 1.8,
+      "severity": "low",
+      "fixed_versions": [
+        "5.4"
+      ],
+      "remediation": "upgrade pyyaml to >= 5.4"
+    }
+  ]
+}

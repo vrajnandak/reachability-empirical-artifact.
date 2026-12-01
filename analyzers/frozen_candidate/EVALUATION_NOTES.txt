@@ -1,0 +1,10 @@
+Frozen experimental analyzer candidate: after indirect-call stress fixes.
+Development benchmark: 23 cases; TP=14, FN=2, FP=0, TN=7.
+Sensitivity=87.50%; specificity=100.00%.
+Predictions match the recorded combined patch on all 23 cases.
+Synthetic source-construct matrix: 10/10 passed before the latest stress patch.
+Latest synthetic stress matrix: 12/12 passed.
+Synthetic fixtures are not independent real-world CVE validation.
+The six diagnostic cases were inspected during development and are not an untouched holdout.
+The prior end-to-end CLI scan of those six cases had no dependency manifests and returned zero findings; do not use that run as reachability evidence.
+Do not edit this snapshot. For any further code changes, make a new experimental copy.

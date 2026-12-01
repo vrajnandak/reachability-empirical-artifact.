@@ -1,0 +1,6 @@
+/home/anon/20cred_project/rq2_research_venv/lib/python3.12/site-packages/tree_sitter/__init__.py:36: FutureWarning: Language(path, name) is deprecated. Use Language(ptr, name) instead.
+  warn("{} is deprecated. Use {} instead.".format(old, new), FutureWarning)
+{"ts": "2026-10-09T10:44:14.959Z", "level": "INFO", "logger": "reachable_cve.vulndb", "event": "collect_done", "n_packages": 1, "n_advisories": 2}
+{"ts": "2026-10-09T10:44:15.020Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "GHSA-8q59-q68h-6hv4", "cve_ids": ["CVE-2020-14343"], "package": "pyyaml", "reachable": false, "matched_symbol": null, "score": 3.1, "severity": "informational", "in_kev": false, "cvss": 9.8, "epss": 0.05984, "taint_reason": null}
+{"ts": "2026-10-09T10:44:15.020Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "PYSEC-2021-142", "cve_ids": ["CVE-2020-14343"], "package": "pyyaml", "reachable": false, "matched_symbol": null, "score": 0.2, "severity": "informational", "in_kev": false, "cvss": null, "epss": 0.05984, "taint_reason": null}
+{"ts": "2026-10-09T10:44:15.020Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "scan_done", "repo": "/home/anon/20cred_project/rq2_negative_controls/cases/alias_pyyaml_safe", "decision": "PASS", "n_findings": 2, "n_reachable": 0}

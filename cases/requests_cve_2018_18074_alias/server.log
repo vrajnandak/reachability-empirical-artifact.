@@ -1,0 +1,6 @@
+HTTP_SERVER_READY
+HTTPS_SERVER_READY
+REDIRECT_TARGET=http://127.0.0.1:18081/final
+SERVERS_READY
+HTTPS_RECEIVED path=/start authorization='Bearer RQ2_TEST_SECRET_2018' cookie=None
+HTTP_RECEIVED path=/final authorization='Bearer RQ2_TEST_SECRET_2018' cookie=None

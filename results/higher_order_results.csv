@@ -1,0 +1,7 @@
+case,construct,runtime_ground_truth,baseline_reachable,patched_reachable,baseline_verdict,patched_verdict
+heldout_pyyaml_callback,callback,true,false,false,MISSED,MISSED
+heldout_pyyaml_factory,factory_return,true,false,false,MISSED,MISSED
+heldout_pyyaml_partial,functools.partial,true,false,false,MISSED,MISSED
+heldout_pyyaml_callback_safe,callback,false,false,false,TRUE_NEGATIVE,TRUE_NEGATIVE
+heldout_pyyaml_factory_safe,factory_return,false,false,false,TRUE_NEGATIVE,TRUE_NEGATIVE
+heldout_pyyaml_partial_safe,functools.partial,false,false,false,TRUE_NEGATIVE,TRUE_NEGATIVE

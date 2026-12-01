@@ -1,0 +1,5 @@
+HTTPS_SERVER_READY
+HTTPS_URL=https://127.0.0.1:18444
+SERVERS_READY
+SERVER_RECEIVED path=/warmup connection_fd=4
+SERVER_RECEIVED path=/secure connection_fd=4

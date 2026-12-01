@@ -1,0 +1,72 @@
+/home/anon/20cred_project/rq1/analyzer-venv/lib/python3.10/site-packages/tree_sitter/__init__.py:36: FutureWarning: Language(path, name) is deprecated. Use Language(ptr, name) instead.
+  warn("{} is deprecated. Use {} instead.".format(old, new), FutureWarning)
+{"ts": "2026-09-27T09:30:03.811Z", "level": "INFO", "logger": "reachable_cve.vulndb", "event": "kev_query", "cache": "miss"}
+{"ts": "2026-09-27T09:30:03.843Z", "level": "INFO", "logger": "reachable_cve.vulndb", "event": "osv_query", "package": "requests", "version": "2.19.0", "cache": "miss"}
+{"ts": "2026-09-27T09:30:03.962Z", "level": "INFO", "logger": "httpx", "message": "HTTP Request: GET https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json \"HTTP/1.1 200 OK\""}
+{"ts": "2026-09-27T09:30:04.511Z", "level": "INFO", "logger": "httpx", "message": "HTTP Request: POST https://api.osv.dev/v1/query \"HTTP/1.1 200 OK\""}
+{"ts": "2026-09-27T09:30:04.609Z", "level": "INFO", "logger": "reachable_cve.vulndb", "event": "epss_query", "n_cves": 5, "cache": "miss"}
+{"ts": "2026-09-27T09:30:05.594Z", "level": "INFO", "logger": "httpx", "message": "HTTP Request: GET https://api.first.org/data/v1/epss?cve=CVE-2018-18074%2CCVE-2023-32681%2CCVE-2024-35195%2CCVE-2024-47081%2CCVE-2026-25645 \"HTTP/1.1 200 OK\""}
+{"ts": "2026-09-27T09:30:05.598Z", "level": "INFO", "logger": "reachable_cve.vulndb", "event": "collect_done", "n_packages": 1, "n_advisories": 10}
+{"ts": "2026-09-27T09:30:05.603Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "GHSA-9hjg-9r4m-mvj7", "cve_ids": ["CVE-2024-47081"], "package": "requests", "reachable": true, "matched_symbol": "requests.get", "score": 16.2, "severity": "low", "in_kev": false, "cvss": 5.3, "epss": 0.0098, "taint_reason": "no_rule"}
+{"ts": "2026-09-27T09:30:05.603Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "GHSA-9wx4-h78v-vm56", "cve_ids": ["CVE-2024-35195"], "package": "requests", "reachable": true, "matched_symbol": "requests.get", "score": 16.9, "severity": "low", "in_kev": false, "cvss": 5.6, "epss": 0.0034, "taint_reason": "no_rule"}
+{"ts": "2026-09-27T09:30:05.603Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "GHSA-gc5v-m9x4-r6x2", "cve_ids": ["CVE-2026-25645"], "package": "requests", "reachable": true, "matched_symbol": "requests.get", "score": 13.3, "severity": "low", "in_kev": false, "cvss": 4.4, "epss": 0.00185, "taint_reason": "no_rule"}
+{"ts": "2026-09-27T09:30:05.603Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "GHSA-j8r2-6x86-q33q", "cve_ids": ["CVE-2023-32681"], "package": "requests", "reachable": false, "matched_symbol": null, "score": 1.9, "severity": "informational", "in_kev": false, "cvss": 6.1, "epss": 0.02974, "taint_reason": "required_kwargs_missing"}
+{"ts": "2026-09-27T09:30:05.604Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "GHSA-x84v-xcm2-53pg", "cve_ids": ["CVE-2018-18074"], "package": "requests", "reachable": true, "matched_symbol": "requests.get", "score": 24.7, "severity": "low", "in_kev": false, "cvss": 7.5, "epss": 0.07443, "taint_reason": "no_rule"}
+{"ts": "2026-09-27T09:30:05.604Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "PYSEC-2018-28", "cve_ids": ["CVE-2018-18074"], "package": "requests", "reachable": true, "matched_symbol": "requests.get", "score": 2.2, "severity": "low", "in_kev": false, "cvss": null, "epss": 0.07443, "taint_reason": "no_rule"}
+{"ts": "2026-09-27T09:30:05.604Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "PYSEC-2023-74", "cve_ids": ["CVE-2023-32681"], "package": "requests", "reachable": false, "matched_symbol": null, "score": 0.1, "severity": "informational", "in_kev": false, "cvss": null, "epss": 0.02974, "taint_reason": "required_kwargs_missing"}
+{"ts": "2026-09-27T09:30:05.604Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "PYSEC-2026-1872", "cve_ids": ["CVE-2024-47081"], "package": "requests", "reachable": true, "matched_symbol": "requests.get", "score": 16.2, "severity": "low", "in_kev": false, "cvss": 5.3, "epss": 0.0098, "taint_reason": "no_rule"}
+{"ts": "2026-09-27T09:30:05.604Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "PYSEC-2026-1873", "cve_ids": ["CVE-2024-35195"], "package": "requests", "reachable": true, "matched_symbol": "requests.get", "score": 16.9, "severity": "low", "in_kev": false, "cvss": 5.6, "epss": 0.0034, "taint_reason": "no_rule"}
+{"ts": "2026-09-27T09:30:05.604Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "finding", "osv_id": "PYSEC-2026-2275", "cve_ids": ["CVE-2026-25645"], "package": "requests", "reachable": true, "matched_symbol": "requests.get", "score": 16.6, "severity": "low", "in_kev": false, "cvss": 5.5, "epss": 0.00185, "taint_reason": "no_rule"}
+{"ts": "2026-09-27T09:30:05.604Z", "level": "INFO", "logger": "reachable_cve.engine", "event": "scan_done", "repo": ".", "decision": "WARN", "n_findings": 10, "n_reachable": 8}
+Decision: WARN — 8 reachable finding(s) below block threshold
+
+                                       reachable-cve scan                                       
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┳━━━━━━┳━━━━━━━┳━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ OSV ID              ┃ Pkg      ┃ Ver    ┃ CVSS ┃ EPSS  ┃ KEV ┃ Reach ┃ Score ┃ Severity      ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━╇━━━━━━╇━━━━━━━╇━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ GHSA-x84v-xcm2-53pg │ requests │ 2.19.0 │ 7.5  │ 0.074 │ no  │ yes   │ 24.7  │ low           │
+│ GHSA-9wx4-h78v-vm56 │ requests │ 2.19.0 │ 5.6  │ 0.003 │ no  │ yes   │ 16.9  │ low           │
+│ PYSEC-2026-1873     │ requests │ 2.19.0 │ 5.6  │ 0.003 │ no  │ yes   │ 16.9  │ low           │
+│ PYSEC-2026-2275     │ requests │ 2.19.0 │ 5.5  │ 0.002 │ no  │ yes   │ 16.6  │ low           │
+│ GHSA-9hjg-9r4m-mvj7 │ requests │ 2.19.0 │ 5.3  │ 0.010 │ no  │ yes   │ 16.2  │ low           │
+│ PYSEC-2026-1872     │ requests │ 2.19.0 │ 5.3  │ 0.010 │ no  │ yes   │ 16.2  │ low           │
+│ GHSA-gc5v-m9x4-r6x2 │ requests │ 2.19.0 │ 4.4  │ 0.002 │ no  │ yes   │ 13.3  │ low           │
+│ PYSEC-2018-28       │ requests │ 2.19.0 │ 0.0  │ 0.074 │ no  │ yes   │ 2.2   │ low           │
+│ GHSA-j8r2-6x86-q33q │ requests │ 2.19.0 │ 6.1  │ 0.030 │ no  │ no    │ 1.9   │ informational │
+│ PYSEC-2023-74       │ requests │ 2.19.0 │ 0.0  │ 0.030 │ no  │ no    │ 0.1   │ informational │
+└─────────────────────┴──────────┴────────┴──────┴───────┴─────┴───────┴───────┴───────────────┘
+
+Attack paths:
+
+GHSA-x84v-xcm2-53pg (requests)
+  client.<module>
+  -> requests.get                         client.py:5  <- SINK
+
+GHSA-9wx4-h78v-vm56 (requests)
+  client.<module>
+  -> requests.get                         client.py:5  <- SINK
+
+PYSEC-2026-1873 (requests)
+  client.<module>
+  -> requests.get                         client.py:5  <- SINK
+
+PYSEC-2026-2275 (requests)
+  client.<module>
+  -> requests.get                         client.py:5  <- SINK
+
+GHSA-9hjg-9r4m-mvj7 (requests)
+  client.<module>
+  -> requests.get                         client.py:5  <- SINK
+
+PYSEC-2026-1872 (requests)
+  client.<module>
+  -> requests.get                         client.py:5  <- SINK
+
+GHSA-gc5v-m9x4-r6x2 (requests)
+  client.<module>
+  -> requests.get                         client.py:5  <- SINK
+
+PYSEC-2018-28 (requests)
+  client.<module>
+  -> requests.get                         client.py:5  <- SINK
+

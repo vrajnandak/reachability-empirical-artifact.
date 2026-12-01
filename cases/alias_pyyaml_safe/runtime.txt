@@ -1,0 +1,7 @@
+Starting controlled alias + safe PyYAML test...
+PyYAML version: 5.3.1
+Creating alias: load = yaml.safe_load
+ALIAS_CREATED: load -> yaml.safe_load
+Calling aliased yaml.safe_load...
+RUNTIME_SAFE_BEHAVIOR_CONFIRMED: alias -> yaml.safe_load
+yaml.safe_load returned: {'name': 'test', 'role': 'user'}

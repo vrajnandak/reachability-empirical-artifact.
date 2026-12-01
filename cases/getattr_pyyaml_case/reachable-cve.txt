@@ -1,0 +1,20 @@
+Decision: WARN — 2 reachable finding(s) below block threshold
+
+                                   reachable-cve scan                                   
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━┳━━━━━━━┳━━━━━┳━━━━━━━┳━━━━━━━┳━━━━━━━━━━┓
+┃ OSV ID              ┃ Pkg    ┃ Ver   ┃ CVSS ┃ EPSS  ┃ KEV ┃ Reach ┃ Score ┃ Severity ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━╇━━━━━━━╇━━━━━╇━━━━━━━╇━━━━━━━╇━━━━━━━━━━┩
+│ GHSA-8q59-q68h-6hv4 │ pyyaml │ 5.3.1 │ 9.8  │ 0.060 │ no  │ yes   │ 31.2  │ medium   │
+│ PYSEC-2021-142      │ pyyaml │ 5.3.1 │ 0.0  │ 0.060 │ no  │ yes   │ 1.8   │ low      │
+└─────────────────────┴────────┴───────┴──────┴───────┴─────┴───────┴───────┴──────────┘
+
+Attack paths:
+
+GHSA-8q59-q68h-6hv4 (pyyaml)
+  app.<module>
+  -> yaml.load                            app.py:20  <- SINK
+
+PYSEC-2021-142 (pyyaml)
+  app.<module>
+  -> yaml.load                            app.py:20  <- SINK
+

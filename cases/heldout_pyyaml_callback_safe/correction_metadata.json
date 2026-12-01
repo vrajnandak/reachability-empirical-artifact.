@@ -1,0 +1,11 @@
+{
+  "source_case": "/home/anon/20cred_project/rq2_multicve/cases/heldout_pyyaml_callback_safe",
+  "corrected_case": "/home/anon/20cred_project/rq2_multicve/results/corrected_cve14343_20261115_142314/cases/heldout/heldout_pyyaml_callback_safe",
+  "dataset_label": "heldout/heldout_pyyaml_callback_safe",
+  "ground_truth": "SAFE",
+  "cve": "CVE-2020-14343",
+  "pyyaml_version": "5.3.1",
+  "payload": "python/object/new tuple/map/eval; harmless print marker",
+  "loader": "yaml.safe_load",
+  "loader_argument_replacements": 0
+}

@@ -1,0 +1,1 @@
+{"schema":"reachability-security-decision/v1","security":{"decision":"ALLOW","policy":"BLOCK_IF_REACHABLE_CVE","reachable_cves":[]}}

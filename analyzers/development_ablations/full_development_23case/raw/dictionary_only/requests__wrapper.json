@@ -1,0 +1,249 @@
+{
+  "decision": {
+    "verdict": "WARN",
+    "reason": "8 reachable finding(s) below block threshold"
+  },
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 8,
+    "informational": 2
+  },
+  "findings": [
+    {
+      "osv_id": "GHSA-x84v-xcm2-53pg",
+      "cve_ids": [
+        "CVE-2018-18074"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": 7.5,
+      "epss": 0.07443,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "requests.get",
+      "path": [
+        "client.<module>",
+        "client.fetch",
+        "ext:requests.get"
+      ],
+      "score": 24.7,
+      "severity": "low",
+      "fixed_versions": [
+        "2.20.0"
+      ],
+      "remediation": "upgrade requests to >= 2.20.0"
+    },
+    {
+      "osv_id": "GHSA-9wx4-h78v-vm56",
+      "cve_ids": [
+        "CVE-2024-35195"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": 5.6,
+      "epss": 0.0034,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "requests.get",
+      "path": [
+        "client.<module>",
+        "client.fetch",
+        "ext:requests.get"
+      ],
+      "score": 16.9,
+      "severity": "low",
+      "fixed_versions": [
+        "2.32.0"
+      ],
+      "remediation": "upgrade requests to >= 2.32.0"
+    },
+    {
+      "osv_id": "PYSEC-2026-1873",
+      "cve_ids": [
+        "CVE-2024-35195"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": 5.6,
+      "epss": 0.0034,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "requests.get",
+      "path": [
+        "client.<module>",
+        "client.fetch",
+        "ext:requests.get"
+      ],
+      "score": 16.9,
+      "severity": "low",
+      "fixed_versions": [
+        "2.32.0"
+      ],
+      "remediation": "upgrade requests to >= 2.32.0"
+    },
+    {
+      "osv_id": "PYSEC-2026-2275",
+      "cve_ids": [
+        "CVE-2026-25645"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": 5.5,
+      "epss": 0.00185,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "requests.get",
+      "path": [
+        "client.<module>",
+        "client.fetch",
+        "ext:requests.get"
+      ],
+      "score": 16.6,
+      "severity": "low",
+      "fixed_versions": [
+        "2.33.0"
+      ],
+      "remediation": "upgrade requests to >= 2.33.0"
+    },
+    {
+      "osv_id": "GHSA-9hjg-9r4m-mvj7",
+      "cve_ids": [
+        "CVE-2024-47081"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": 5.3,
+      "epss": 0.0098,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "requests.get",
+      "path": [
+        "client.<module>",
+        "client.fetch",
+        "ext:requests.get"
+      ],
+      "score": 16.2,
+      "severity": "low",
+      "fixed_versions": [
+        "2.32.4"
+      ],
+      "remediation": "upgrade requests to >= 2.32.4"
+    },
+    {
+      "osv_id": "PYSEC-2026-1872",
+      "cve_ids": [
+        "CVE-2024-47081"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": 5.3,
+      "epss": 0.0098,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "requests.get",
+      "path": [
+        "client.<module>",
+        "client.fetch",
+        "ext:requests.get"
+      ],
+      "score": 16.2,
+      "severity": "low",
+      "fixed_versions": [
+        "2.32.4"
+      ],
+      "remediation": "upgrade requests to >= 2.32.4"
+    },
+    {
+      "osv_id": "GHSA-gc5v-m9x4-r6x2",
+      "cve_ids": [
+        "CVE-2026-25645"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": 4.4,
+      "epss": 0.00185,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "requests.get",
+      "path": [
+        "client.<module>",
+        "client.fetch",
+        "ext:requests.get"
+      ],
+      "score": 13.3,
+      "severity": "low",
+      "fixed_versions": [
+        "2.33.0"
+      ],
+      "remediation": "upgrade requests to >= 2.33.0"
+    },
+    {
+      "osv_id": "PYSEC-2018-28",
+      "cve_ids": [
+        "CVE-2018-18074"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": null,
+      "epss": 0.07443,
+      "in_kev": false,
+      "reachable": true,
+      "matched_symbol": "requests.get",
+      "path": [
+        "client.<module>",
+        "client.fetch",
+        "ext:requests.get"
+      ],
+      "score": 2.2,
+      "severity": "low",
+      "fixed_versions": [
+        "2.20.0",
+        "c45d7c49ea75133e52ab22a8e9e13173938e36ff"
+      ],
+      "remediation": "upgrade requests to >= 2.20.0"
+    },
+    {
+      "osv_id": "GHSA-j8r2-6x86-q33q",
+      "cve_ids": [
+        "CVE-2023-32681"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": 6.1,
+      "epss": 0.02974,
+      "in_kev": false,
+      "reachable": false,
+      "matched_symbol": null,
+      "path": [],
+      "score": 1.9,
+      "severity": "informational",
+      "fixed_versions": [
+        "2.31.0"
+      ],
+      "remediation": "upgrade requests to >= 2.31.0"
+    },
+    {
+      "osv_id": "PYSEC-2023-74",
+      "cve_ids": [
+        "CVE-2023-32681"
+      ],
+      "package": "requests",
+      "installed_version": "2.19.0",
+      "cvss": null,
+      "epss": 0.02974,
+      "in_kev": false,
+      "reachable": false,
+      "matched_symbol": null,
+      "path": [],
+      "score": 0.1,
+      "severity": "informational",
+      "fixed_versions": [
+        "2.31.0",
+        "74ea7cf7a6a27a4eeb2ae24e162bcc942a6706d5"
+      ],
+      "remediation": "upgrade requests to >= 2.31.0"
+    }
+  ]
+}

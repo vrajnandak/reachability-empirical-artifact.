@@ -1,0 +1,13 @@
+metric,value
+cases,23
+scan_errors_or_timeouts,0
+cases_missing_target_cve_record,0
+unknown_ground_truth,0
+TP,14
+FN,2
+FP,0
+TN,7
+sensitivity_pct,87.50
+specificity_pct,100.00
+mismatches_vs_recorded_combined_patch,0
+mismatches_vs_canonical_patched_column,0

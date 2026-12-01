@@ -1,0 +1,18 @@
+/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/.venv/lib/python3.10/site-packages/urllib3/connectionpool.py:852: InsecureRequestWarning: Unverified HTTPS request is being made. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#ssl-warnings
+  warnings.warn((
+Traceback (most recent call last):
+  File "/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/client.py", line 5, in <module>
+    response = requests.get(
+  File "/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/.venv/lib/python3.10/site-packages/requests/api.py", line 72, in get
+    return request('get', url, params=params, **kwargs)
+  File "/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/.venv/lib/python3.10/site-packages/requests/api.py", line 58, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/.venv/lib/python3.10/site-packages/requests/sessions.py", line 512, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/.venv/lib/python3.10/site-packages/requests/sessions.py", line 644, in send
+    history = [resp for resp in gen] if allow_redirects else []
+  File "/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/.venv/lib/python3.10/site-packages/requests/sessions.py", line 644, in <listcomp>
+    history = [resp for resp in gen] if allow_redirects else []
+  File "/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2018_18074_direct/.venv/lib/python3.10/site-packages/requests/sessions.py", line 140, in resolve_redirects
+    raise TooManyRedirects('Exceeded %s redirects.' % self.max_redirects, response=resp)
+requests.exceptions.TooManyRedirects: Exceeded 30 redirects.

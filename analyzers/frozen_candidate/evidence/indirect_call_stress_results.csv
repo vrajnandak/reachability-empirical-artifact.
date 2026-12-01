@@ -1,0 +1,13 @@
+case,expected,actual,passed,path,error
+callback_keyword_unsafe,True,False,False,,
+callback_keyword_safe,False,False,True,,
+callback_second_positional,True,True,True,app.<module> -> app.dispatch -> ext:yaml.load,
+callback_local_alias_inside_receiver,True,False,False,,
+factory_returns_local_alias,True,True,True,app.<module> -> ext:yaml.load,
+factory_module_import_alias,True,True,True,app.<module> -> ext:yaml.load,
+partial_imported_alias,True,False,False,,
+partial_module_alias,True,False,False,,
+partial_underlying_import_alias,True,True,True,app.<module> -> ext:yaml.load,
+partial_safe_imported_alias,False,False,True,,
+partial_unused_still_safe,False,False,True,,
+class_attribute_unsafe_loader,True,True,True,app.<module> -> app.Reader.read -> ext:yaml.load,

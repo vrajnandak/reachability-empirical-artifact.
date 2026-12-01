@@ -1,0 +1,17 @@
+package,case,recorded_baseline,recorded_patched,baseline,alias_only,dictionary_only,both,ablation_interpretation
+requests,direct,1,1,true,true,true,true,Already detected by baseline
+requests,local_alias,0,1,false,true,false,true,Recovered by alias resolution only
+requests,dict_two_hop,0,1,false,false,true,true,Recovered by dictionary resolution only
+requests,getattr,1,1,true,true,true,true,Already detected by baseline
+requests,mt_alias,0,1,false,true,false,true,Recovered by alias resolution only
+requests,mt_dict,0,1,false,false,true,true,Recovered by dictionary resolution only
+requests,mt_getattr,1,1,true,true,true,true,Already detected by baseline
+requests,import_alias,1,1,true,true,true,true,Already detected by baseline
+requests,wrapper,1,1,true,true,true,true,Already detected by baseline
+pyyaml,local_alias,0,1,false,true,false,true,Recovered by alias resolution only
+pyyaml,decorator,1,1,true,true,true,true,Already detected by baseline
+pyyaml,dynamic_dict,0,0,false,false,false,false,Still missed by combined variant
+pyyaml,getattr,1,1,true,true,true,true,Already detected by baseline
+pyyaml,dynamic_import,0,0,false,false,false,false,Still missed by combined variant
+pyyaml,monkeypatch,1,1,true,true,true,true,Already detected by baseline
+pyyaml,constant_dict,0,1,false,false,true,true,Recovered by dictionary resolution only

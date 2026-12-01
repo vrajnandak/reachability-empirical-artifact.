@@ -1,0 +1,6 @@
+#!/home/anon/20cred_project/rq2_multicve/cases/requests_cve_2024_35195_session/.venv/bin/python
+import sys
+from idna.cli import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())

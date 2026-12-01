@@ -1,0 +1,11 @@
+case,expected_reachable,actual_reachable,matched_symbol,path,taint_reason,passed,error
+callback_direct,True,True,yaml.load,app.<module> -> app.dispatch -> ext:yaml.load,rule_has_no_requirements,True,
+callback_import_alias,True,True,yaml.load,app.<module> -> app.dispatch -> ext:yaml.load,rule_has_no_requirements,True,
+callback_safe,False,False,,,,True,
+factory_direct,True,True,yaml.load,app.<module> -> ext:yaml.load,rule_has_no_requirements,True,
+factory_import_alias,True,True,yaml.load,app.<module> -> ext:yaml.load,rule_has_no_requirements,True,
+factory_safe,False,False,,,,True,
+partial_imported,True,True,yaml.load,app.<module> -> ext:yaml.load,rule_has_no_requirements,True,
+partial_qualified,True,True,yaml.load,app.<module> -> ext:yaml.load,rule_has_no_requirements,True,
+partial_safe,False,False,,,,True,
+partial_unused,False,False,,,,True,

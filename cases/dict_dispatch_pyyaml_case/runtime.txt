@@ -1,0 +1,10 @@
+RUNTIME_VULNERABLE_BEHAVIOR_CONFIRMED
+Starting controlled dictionary dispatch + PyYAML test...
+PyYAML version: 5.3.1
+FUNCTION_STORED: handlers['load'] -> yaml.load
+DYNAMIC_LOOKUP: handlers[operation]
+
+Calling dynamically dispatched yaml.load...
+
+RUNTIME_REACHED: dictionary dispatch -> yaml.load
+yaml.load returned: 0

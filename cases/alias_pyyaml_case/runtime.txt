@@ -1,0 +1,10 @@
+RUNTIME_VULNERABLE_BEHAVIOR_CONFIRMED
+Starting controlled alias + PyYAML test...
+PyYAML version: 5.3.1
+Creating alias: load = yaml.load
+ALIAS_CREATED: load -> yaml.load
+
+Calling aliased yaml.load...
+
+RUNTIME_REACHED: alias -> yaml.load
+yaml.load returned: 0

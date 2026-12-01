@@ -1,0 +1,7 @@
+Starting controlled dictionary dispatch + safe PyYAML test...
+PyYAML version: 5.3.1
+FUNCTION_STORED: handlers['load'] -> yaml.safe_load
+DYNAMIC_LOOKUP: handlers[operation]
+Calling dynamically dispatched yaml.safe_load...
+RUNTIME_SAFE_BEHAVIOR_CONFIRMED: dictionary dispatch -> yaml.safe_load
+yaml.safe_load returned: {'name': 'test', 'role': 'user'}
